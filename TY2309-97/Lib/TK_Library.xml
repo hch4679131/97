@@ -1,0 +1,2183 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TK_Library</name>
+    </assembly>
+    <members>
+        <member name="T:TK_Library.TK_Communication.CommunicationType">
+            <summary>
+            通信类型
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.CommunicationType.SerialPort">
+            <summary>
+            串口
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.CommunicationType.TCPClient">
+            <summary>
+            TCP客户端
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.CommunicationType.TCPServer">
+            <summary>
+            TCP服务器
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.DataType">
+            <summary>
+            数据收发类型
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataType.String">
+            <summary>
+            字符串
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataType.Byte">
+            <summary>
+            字节
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Communication">
+            <summary>
+            通信
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Communication.instance">
+            <summary>
+            函数静态入口
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Communication.Instance">
+            <summary>
+            函数静态入口
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateNet(TK_Library.TK_Communication.CommunicationType)">
+            <summary>
+            创建通信对象
+            </summary>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateHttp(System.String)">
+            <summary>
+            创建Http通信对象
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateHttp(System.String,System.String,System.String)">
+            <summary>
+             创建Http通信对象
+            </summary>
+            <param name="url"></param>
+            <param name="tag"></param>
+            <param name="path"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreatePortConfig(System.String,TK_Library.TK_Communication.Baud,TK_Library.TK_Communication.DataBit,TK_Library.TK_Communication.StopBit,TK_Library.TK_Communication.ParityBit,System.Text.Encoding,TK_Library.TK_Communication.DataType,System.String,System.String,System.Boolean,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            生成串口配置
+            </summary>
+            <param name="portName"></param>
+            <param name="baud"></param>
+            <param name="dataBit"></param>
+            <param name="stopBit"></param>
+            <param name="parityBit"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <param name="deviceTag"></param>
+            <param name="logPath"></param>
+            <param name="autoReceive"></param>
+            <param name="receiveDelay"></param>
+            <param name="sendSize"></param>
+            <param name="receiveSize"></param>
+            <param name="sendTimeOut"></param>
+            <param name="receiveTimeOut"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreatePortConfig(System.String,TK_Library.TK_Communication.Baud,TK_Library.TK_Communication.DataBit,TK_Library.TK_Communication.StopBit,TK_Library.TK_Communication.ParityBit,System.Text.Encoding,TK_Library.TK_Communication.DataType,System.String,System.String)">
+            <summary>
+            生成串口配置
+            </summary>
+            <param name="portName"></param>
+            <param name="baud"></param>
+            <param name="dataBit"></param>
+            <param name="stopBit"></param>
+            <param name="parityBit"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <param name="deviceTag"></param>
+            <param name="logPath"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreatePortConfig(System.String,TK_Library.TK_Communication.Baud,TK_Library.TK_Communication.DataBit,TK_Library.TK_Communication.StopBit,TK_Library.TK_Communication.ParityBit,System.Text.Encoding,TK_Library.TK_Communication.DataType)">
+            <summary>
+            生成串口配置
+            </summary>
+            <param name="portName"></param>
+            <param name="baud"></param>
+            <param name="dataBit"></param>
+            <param name="stopBit"></param>
+            <param name="parityBit"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateSocketConfig(System.String,System.Int32,System.Text.Encoding,TK_Library.TK_Communication.DataType,System.String,System.String,System.Boolean,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            生成网口配置
+            </summary>
+            <param name="ipAddress"></param>
+            <param name="port"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <param name="deviceTag"></param>
+            <param name="logPath"></param>
+            <param name="autoReceive"></param>
+            <param name="receiveDelay"></param>
+            <param name="sendSize"></param>
+            <param name="receiveSize"></param>
+            <param name="sendTimeOut"></param>
+            <param name="receiveTimeOut"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateSocketConfig(System.String,System.Int32,System.Text.Encoding,TK_Library.TK_Communication.DataType,System.String,System.String)">
+            <summary>
+            生成网口配置
+            </summary>
+            <param name="ipAddress"></param>
+            <param name="port"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <param name="deviceTag"></param>
+            <param name="logPath"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.Communication.CreateSocketConfig(System.String,System.Int32,System.Text.Encoding,TK_Library.TK_Communication.DataType)">
+            <summary>
+            生成网口配置
+            </summary>
+            <param name="ipAddress"></param>
+            <param name="port"></param>
+            <param name="encoding"></param>
+            <param name="dataType"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Accept">
+            <summary>
+            接收新连接事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Accept.NewAccpet">
+            <summary>
+            新的客户端连接
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Accept.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Accept.IsSuccess">
+            <summary>
+            是否成功
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Accept.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Connect">
+            <summary>
+            连接
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Connect.IsSuccess">
+            <summary>
+            是否成功
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Connect.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Connect.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.DisConnect">
+            <summary>
+            断开事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.DisConnect.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.ICommunication">
+            <summary>
+            通信对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.OnDisConnect">
+            <summary>
+            连接/断开事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.OnReceive">
+            <summary>
+            接收事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.OnAccept">
+            <summary>
+            接受事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.Logger">
+            <summary>
+            日志对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.Base">
+            <summary>
+            通信基础对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ICommunication.Clients">
+            <summary>
+            服务器所有客户端连接(服务器)
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.Open(TK_Library.TK_Communication.IConfig,System.Int32)">
+            <summary>
+            启动
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.Close">
+            <summary>
+            关闭
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.Send(System.Byte[])">
+            <summary>
+            发送字节
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.Send(System.String)">
+            <summary>
+            发送字符串
+            </summary>
+            <param name="text"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.Receive(System.Int32)">
+            <summary>
+            接收
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.SendAndReceive(System.Byte[],System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收字节
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ICommunication.SendAndReceive(System.String,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收字节
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.DeviceTag">
+            <summary>
+            设备标识
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.DeviceLogPath">
+            <summary>
+            通信日志路径
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.AutoWriteLog">
+            <summary>
+            自动写通信日志
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.SendTimeOut">
+            <summary>
+            发送超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.ReceiveTimeOut">
+            <summary>
+            接收超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.ReceiveSize">
+            <summary>
+            最大接收存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.SendSize">
+            <summary>
+            最大发送存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.AutoReceive">
+            <summary>
+            自动接收消息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.AutoReceiveDelay">
+            <summary>
+            接收延时
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.Encoding">
+            <summary>
+            编码格式
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IConfig.DataType">
+            <summary>
+            数据类型
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Receive">
+            <summary>
+            接收事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Receive.IsSuccess">
+            <summary>
+            是否成功
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Receive.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Receive.ReceiveBytes">
+            <summary>
+            接收的消息(字节)
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Receive.ReceiveText">
+            <summary>
+            接收的消息(字符串)
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Receive.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Send">
+            <summary>
+            发送事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Send.IsSuccess">
+            <summary>
+            是否成功
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Send.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.Send.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.HttpNet">
+            <summary>
+            Http通信类
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.HttpNet.httpBase">
+             <summary>
+            Http通信对象
+             </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.HttpNet.Logger">
+            <summary>
+            日志对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.#ctor(System.String,System.String,System.String)">
+            <summary>
+            初始化
+            </summary>
+            <param name="baseUrl"></param>
+            <param name="tag">
+            <param name="path"/></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.#ctor(System.String)">
+            <summary>
+            初始化
+            </summary>
+            <param name="baseUrl"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.GetObject``1(System.String,System.Text.Encoding)">
+            <summary>
+            Get对象
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="url"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.GetString(System.String)">
+            <summary>
+            Get字符串
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.Post``2(System.String,``0,System.Text.Encoding)">
+            <summary>
+            Post对象
+            </summary>
+            <typeparam name="T1"></typeparam>
+            <typeparam name="T2"></typeparam>
+            <param name="url"></param>
+            <param name="data"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpNet.Post``1(System.String,``0,System.Text.Encoding)">
+            <summary>
+            Post字符串
+            </summary>
+            <param name="url"></param>
+            <param name="data"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="T:TK_Library.TK_Communication.HttpResult">
+            <summary>
+            Http响应结果
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.HttpResult.IsSuccess">
+            <summary>
+            是否成功
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.HttpResult.StartTime">
+            <summary>
+            开始时间
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpResult.#ctor(System.Boolean)">
+            <summary>
+            初始化
+            </summary>
+            <param name="isSuccess"></param>
+            <param name="code"></param>
+        </member>
+        <member name="T:TK_Library.TK_Communication.HttpResult`1">
+            <summary>
+            Http Get 响应结果
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="P:TK_Library.TK_Communication.HttpResult`1.Content">
+            <summary>
+            响应内容
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.HttpResult`1.#ctor(System.Boolean,`0)">
+            <summary>
+            初始化
+            </summary>
+            <param name="isSuccess"></param>
+            <param name="code"></param>
+            <param name="content"></param>
+        </member>
+        <member name="T:TK_Library.TK_Communication.IHttp">
+            <summary>
+            Http接口
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.IHttp.Logger">
+            <summary>
+            日志对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.IHttp.GetObject``1(System.String,System.Text.Encoding)">
+            <summary>
+            Get数据并序列化
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="url"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.IHttp.GetString(System.String)">
+            <summary>
+            Get字符串数据
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.IHttp.Post``2(System.String,``0,System.Text.Encoding)">
+            <summary>
+            序列化并Post数据
+            </summary>
+            <typeparam name="T1"></typeparam>
+            <typeparam name="T2"></typeparam>
+            <param name="url"></param>
+            <param name="data"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.IHttp.Post``1(System.String,``0,System.Text.Encoding)">
+            <summary>
+            序列化并Post数据
+            </summary>
+            <typeparam name="T1"></typeparam>
+            <param name="url"></param>
+            <param name="data"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.PortName">
+            <summary>
+            串口号
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.Baud">
+            <summary>
+            波特率
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.DataBit">
+            <summary>
+            数据位
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.StopBit">
+            <summary>
+            停止位
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.Parity">
+            <summary>
+            校验位
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.SendTimeOut">
+            <summary>
+            发送超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.ReceiveTimeOut">
+            <summary>
+            接收超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.ReceiveSize">
+            <summary>
+            最大接收存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.SendSize">
+            <summary>
+            最大发送存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.DeviceTag">
+            <summary>
+            设备标识符
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.DeviceLogPath">
+            <summary>
+            通信日志路径
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.AutoWriteLog">
+            <summary>
+            自动写通信日志
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.AutoReceive">
+            <summary>
+            自动接收消息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.AutoReceiveDelay">
+            <summary>
+            接收延时
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.Encoding">
+            <summary>
+            编码格式
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortConfig.DataType">
+            <summary>
+            数据类型
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.Baud">
+            <summary>
+            波特率
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud4800">
+            <summary>
+            4800
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud9600">
+            <summary>
+            9600
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud14400">
+            <summary>
+            14400
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud19200">
+            <summary>
+            19200
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud38400">
+            <summary>
+            38400
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud56000">
+            <summary>
+            56000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud57600">
+            <summary>
+            57600
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud115200">
+            <summary>
+            115200
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud128000">
+            <summary>
+            128000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud230400">
+            <summary>
+            230400
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud256000">
+            <summary>
+            256000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud460800">
+            <summary>
+            460800
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud500000">
+            <summary>
+            500000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud512000">
+            <summary>
+            512000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud600000">
+            <summary>
+            600000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud750000">
+            <summary>
+            750000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud921600">
+            <summary>
+            921600
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud1000000">
+            <summary>
+            1000000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud1500000">
+            <summary>
+            1500000
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.Baud.Baud2000000">
+            <summary>
+            2000000
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.DataBit">
+            <summary>
+            数据位
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataBit.DataBit4">
+            <summary>
+            4
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataBit.DataBit5">
+            <summary>
+            5
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataBit.DataBit6">
+            <summary>
+            6
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataBit.DataBit7">
+            <summary>
+            7
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.DataBit.DataBit8">
+            <summary>
+            8
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.StopBit">
+            <summary>
+            停止位
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.StopBit.None">
+            <summary>
+            无
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.StopBit.One">
+            <summary>
+            1
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.StopBit.Two">
+            <summary>
+            2
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.StopBit.OnePointFive">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Communication.ParityBit">
+            <summary>
+            校验位
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ParityBit.None">
+            <summary>
+            无校验
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ParityBit.Odd">
+            <summary>
+            奇校验
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ParityBit.Even">
+            <summary>
+            偶校验
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ParityBit.Mark">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ParityBit.Space">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.IsConnected">
+            <summary>
+            串口状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.OnDisConnect">
+            <summary>
+            连接事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.OnReceive">
+            <summary>
+            接收事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.OnAccept">
+            <summary>
+            接受事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.Config">
+            <summary>
+            配置信息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.Port">
+            <summary>
+            串口通信对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.Logger">
+            <summary>
+            日志打印类
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.Base">
+            <summary>
+            通信基础对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.PortNet.Clients">
+            <summary>
+            服务器所有客户端连接(服务器)
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.PortNet.locker">
+            <summary>
+            锁对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Open(TK_Library.TK_Communication.IConfig,System.Int32)">
+            <summary>
+            启动串口
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Close">
+            <summary>
+            关闭串口
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Port_DataReceived(System.Object,System.IO.Ports.SerialDataReceivedEventArgs)">
+            <summary>
+            接收消息事件
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Send(System.Byte[])">
+            <summary>
+            发送数据
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Send(System.String)">
+            <summary>
+            发送字符串
+            </summary>
+            <param name="text"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.InitialPort(TK_Library.TK_Communication.PortConfig)">
+            <summary>
+            初始化串口
+            </summary>
+            <param name="config"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Dispose">
+            <summary>
+            释放串口对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.Receive(System.Int32)">
+            <summary>
+            接收数据
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.SendAndReceive(System.Byte[],System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收字节
+            </summary>
+            <param name="buffer"></param>
+            <param name="receiveLen"></param>
+            <param name="tryCount"></param>
+            <param name="timeOut"></param>
+            <param name="delayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.PortNet.SendAndReceive(System.String,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收字符串
+            </summary>
+            <param name="buffer"></param>
+            <param name="receiveLen"></param>
+            <param name="tryCount"></param>
+            <param name="timeOut"></param>
+            <param name="delayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.OnDisConnect">
+            <summary>
+            连接事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.OnReceive">
+            <summary>
+            接收事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.OnAccept">
+            <summary>
+            接受事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.Base">
+            <summary>
+            通信基础对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.Clients">
+            <summary>
+            服务器所有客户端连接(服务器)
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.Config">
+            <summary>
+            配置信息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.ReceiveBytes">
+            <summary>
+            接收的数据
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.Logger">
+            <summary>
+            日志打印类
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ClientNet.Socket">
+            <summary>
+            Socket基础对象
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Communication.ClientNet.locker">
+            <summary>
+            锁对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.InitialClientSocket(TK_Library.TK_Communication.SocketConfig,System.Net.Sockets.Socket)">
+            <summary>
+            服务器初始化客户端Socket
+            </summary>
+            <param name="config"></param>
+            <param name="socket"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Open(TK_Library.TK_Communication.IConfig,System.Int32)">
+            <summary>
+            启动Socket
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Close">
+            <summary>
+            关闭Socket
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.BeginReceive">
+            <summary>
+            开始接收消息
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Receive(System.IAsyncResult)">
+            <summary>
+            开始接收消息
+            </summary>
+            <param name="ar"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Send(System.Byte[])">
+            <summary>
+            发送字节数据
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Send(System.String)">
+            <summary>
+            发送字符串数据
+            </summary>
+            <param name="text"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.InitialSocket(TK_Library.TK_Communication.SocketConfig)">
+            <summary>
+            初始化Socket对象
+            </summary>
+            <param name="config"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Dispose">
+            <summary>
+            释放客户端Socket对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.Receive(System.Int32)">
+            <summary>
+            接收数据
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.SendAndReceive(System.Byte[],System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收数据
+            </summary>
+            <param name="buffer"></param>
+            <param name="receiveLen"></param>
+            <param name="tryCount"></param>
+            <param name="timeOut"></param>
+            <param name="delayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ClientNet.SendAndReceive(System.String,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            发送并接收数据
+            </summary>
+            <param name="buffer"></param>
+            <param name="receiveLen"></param>
+            <param name="tryCount"></param>
+            <param name="timeOut"></param>
+            <param name="delayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.OnDisConnect">
+            <summary>
+            连接事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.OnReceive">
+            <summary>
+            接收事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.OnAccept">
+            <summary>
+            接受事件
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.IsConnected">
+            <summary>
+            连接状态
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.Base">
+            <summary>
+            通信基础对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.Clients">
+            <summary>
+            服务器所有客户端连接(服务器)
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.Config">
+            <summary>
+            配置信息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.Socket">
+            <summary>
+            Socket对象
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.ServerNet.Logger">
+            <summary>
+            日志打印类
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.Open(TK_Library.TK_Communication.IConfig,System.Int32)">
+            <summary>
+            启动Socket
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.Close">
+            <summary>
+            关闭Socket
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.BeginAccept(System.IAsyncResult)">
+            <summary>
+            监听Socket
+            </summary>
+            <param name="ar"></param>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.Send(System.Byte[])">
+            <summary>
+            发送数据
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.InitialSocket(TK_Library.TK_Communication.SocketConfig)">
+            <summary>
+            初始化Socket对象
+            </summary>
+            <param name="config"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Communication.ServerNet.Dispose">
+            <summary>
+            释放服务器Socket
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.IPAddress">
+            <summary>
+            IP地址
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.Port">
+            <summary>
+            端口号
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.SendTimeOut">
+            <summary>
+            发送超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.ReceiveTimeOut">
+            <summary>
+            接收超时时间
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.ReceiveSize">
+            <summary>
+            最大接收存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.SendSize">
+            <summary>
+            最大发送存储区
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.DeviceTag">
+            <summary>
+            设备标识符
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.DeviceLogPath">
+            <summary>
+            通信日志路径
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.AutoWriteLog">
+            <summary>
+            自动写日志
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.AutoReceive">
+            <summary>
+            自动接收消息
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.AutoReceiveDelay">
+            <summary>
+            接收延时
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.Encoding">
+            <summary>
+            编码格式
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Communication.SocketConfig.DataType">
+            <summary>
+            数据类型
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.ToBoolArray(System.Byte,System.Boolean)">
+            <summary>
+            将字节转换成位数组
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.ToBoolArray(System.Byte[],System.Int32,System.Boolean)">
+            <summary>
+            将多个字节转换成数据
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.ToByte(System.Boolean[])">
+            <summary>
+            将位数组转换成字节
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.ToByteArray(System.Boolean[])">
+            <summary>
+            将位数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.GetIndexBit(System.Byte,System.UInt16)">
+            <summary>
+            获取字节中某个位的值
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.BoolConvert.SetIndexBit(System.Byte,System.UInt16,System.Boolean)">
+            <summary>
+            写入字节中某个位的值
+            </summary>
+            <param name="buffer"></param>
+            <param name="index"></param>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Int16,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将有符号短整形转换成数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="len"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Int16[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将多个有符号短整型数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.UInt16,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将有符号短整形转换成数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="len"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.UInt16[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将多个无符号短整型数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Int32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将整形转换成字节数组长度4
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Int32[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将多个有符号长整型数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将整形转换成字节数组长度4
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.UInt32[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将多个无符号长整型数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Single,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将整形转换成字节数组长度4
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToByteArray(System.Single[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将多个无符号长整型数组转换成字节数组
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToShort(System.Byte[],System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成短整型,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToShortArray(System.Byte[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成短整形数组,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToUShort(System.Byte[],System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成无符号短整型,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToUShortArray(System.Byte[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成无符号短整形数组,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToInt(System.Byte[],System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成整型,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToIntArray(System.Byte[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成长整形数组,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToUInt(System.Byte[],System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成整型,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToUIntArray(System.Byte[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成无符号长整形数组,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToFloat(System.Byte[],System.UInt32,TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成整型,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.ByteConvert.ToFloatArray(System.Byte[],TK_Library.TK_DataConvert.DataSort)">
+            <summary>
+            将字节数组转换成无符号长整形数组,数组默认高位在前
+            </summary>
+            <param name="buffer"></param>
+            <param name="sort"></param>
+            <returns></returns>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToShort(System.String)">
+            <summary>
+            将字符串转换为有符号短整形
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToUShort(System.String)">
+            <summary>
+            将字符串转换为无符号短整形
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToInt(System.String)">
+            <summary>
+            将字符串转换为有符号长整形
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToUInt(System.String)">
+            <summary>
+            将字符串转换为无符号长整形
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToFloat(System.String)">
+            <summary>
+            将字符串转换为单精度浮点数
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.ToDouble(System.String)">
+            <summary>
+            将字符串转换为双精度浮点数
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.IsIPV4Address(System.String)">
+            <summary>
+            判断是否为IPV4地址
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.IsPortName(System.String)">
+            <summary>
+            判断是否为串口号
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_DataConvert.StringConvert.IsPort(System.String)">
+            <summary>
+            判断是否为端口号
+            </summary>
+            <param name="buffer"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TK_Library.TK_FileConfig.Ini.IniFile">
+            <summary>
+            ini文件基础类
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_FileConfig.Ini.IniFile.Sections">
+            <summary>
+            所有section
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_FileConfig.Ini.IniFile.Item(System.String)">
+            <summary>
+            section索引器
+            </summary>
+            <param name="section"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFile.Load(System.String,System.Text.Encoding)">
+            <summary>
+            加载ini文件
+            </summary>
+            <param name="path"></param>
+            <param name="encoding"></param>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFile.Save(System.String,System.Text.Encoding)">
+            <summary>
+            保存ini文件
+            </summary>
+            <param name="path"></param>
+            <param name="encoding"></param>
+        </member>
+        <member name="T:TK_Library.TK_FileConfig.Ini.IniFileConfig">
+            <summary>
+            Ini文件配置
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.String,System.String)">
+            <summary>
+            读Ini文件
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <param name="def"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.String,System.String,System.String,System.String)">
+            <summary>
+            写Ini文件
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="value"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.Int32,System.String)">
+            <summary>
+            INI文件读取有符号32位整数
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.UInt32,System.String)">
+            <summary>
+            INI文件读取无符号32位整数
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.Int16,System.String)">
+            <summary>
+            INI文件读取有符号16位整数
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.UInt16,System.String)">
+            <summary>
+             INI文件读取无符号16位整数
+             </summary>
+             <param name="section"></param>
+             <param name="key"></param>
+             <param name="def"></param>
+             <param name="filePath"></param>
+             <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.Single,System.String)">
+            <summary>
+            INI文件读取单精度浮点数
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.Double,System.String)">
+            <summary>
+            INI文件读取双精度浮点数
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.ReadIniFile(System.String,System.String,System.Boolean,System.String)">
+            <summary>
+            INI文件读取布尔量
+            </summary>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="def"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.Int32,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入有符号32位整数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.UInt32,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入无符号32位整数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.Int16,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入有符号16位整数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.UInt16,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入无符号16位整数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.Single,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入单精度浮点数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.Double,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入双精度浮点数
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.WriteIniFile(System.Boolean,System.String,System.String,System.String)">
+            <summary>
+            INI文件写入布尔量
+            </summary>
+            <param name="value"></param>
+            <param name="section"></param>
+            <param name="key"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.DeleteSection(System.String,System.String)">
+            <summary>
+            INI文件删除节
+            </summary>
+            <param name="section"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.GetSectionNames(System.String)">
+            <summary>
+            获取ini文件内所有的section名称
+            </summary>
+            <param name="filePath">文件路径</param>
+            <returns>返回一个包含section名称的集合</returns>
+        </member>
+        <member name="M:TK_Library.TK_FileConfig.Ini.IniFileConfig.CreateFile(System.String)">
+            <summary>
+            创建文件
+            </summary>
+            <param name="filePath"></param>
+        </member>
+        <member name="T:TK_Library.TK_FileConfig.Ini.IniKey">
+            <summary>
+            ini文件key
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_FileConfig.Ini.IniKey.Value">
+            <summary>
+            key值
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_FileConfig.Ini.IniSection">
+            <summary>
+            ini文件section
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_FileConfig.Ini.IniSection.Keys">
+            <summary>
+            所有key
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_FileConfig.Ini.IniSection.Item(System.String,System.String)">
+            <summary>
+            key索引器
+            </summary>
+            <param name="key"></param>
+            <param name="defValue"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TK_Library.TK_Log.ILogger">
+            <summary>
+            日志打印接口
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Log.ILogger.Tag">
+            <summary>
+            标志
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Log.ILogger.BasePath">
+            <summary>
+            日志基础路径
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Info(System.String)">
+            <summary>
+            打印普通消息
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Info(System.String,System.Exception)">
+            <summary>
+            打印普通消息
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Error(System.String)">
+            <summary>
+            打印错误消息
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Error(System.String,System.Exception)">
+            <summary>
+            打印错误消息
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Warn(System.String)">
+            <summary>
+            打印警告消息
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Warn(System.String,System.Exception)">
+            <summary>
+            打印警告消息
+            </summary>
+            <param name="msg"></param>
+            <param name="exception"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Fatal(System.String)">
+            <summary>
+            打印致命消息
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:TK_Library.TK_Log.ILogger.Fatal(System.String,System.Exception)">
+            <summary>
+            打印致命消息
+            </summary>
+            <param name="msg"></param>
+            <param name="exception"></param>
+        </member>
+        <member name="T:TK_Library.TK_Log.Logger">
+            <summary>
+            日志打印类
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Log.Logger.Tag">
+            <summary>
+            日志标志
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Log.Logger.BasePath">
+            <summary>
+            日志基础路径
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Log.Logger.lockObj">
+            <summary>
+            锁对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Dispose">
+            <summary>
+            释放日志
+            </summary>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Error(System.String)">
+            <summary>
+            打印错误日志
+            </summary>
+            <param name="message"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Error(System.String,System.Exception)">
+            <summary>
+            打印错误日志
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Fatal(System.String)">
+            <summary>
+            打印致命日志
+            </summary>
+            <param name="message"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Fatal(System.String,System.Exception)">
+            <summary>
+            打印致命日志
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Info(System.String)">
+            <summary>
+            打印普通日志
+            </summary>
+            <param name="message"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Info(System.String,System.Exception)">
+            <summary>
+            打印普通日志
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Warn(System.String)">
+            <summary>
+            打印警告日志
+            </summary>
+            <param name="message"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.Warn(System.String,System.Exception)">
+            <summary>
+            打印警告日志
+            </summary>
+            <param name="message"></param>
+            <param name="exception"></param>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.GetDirectory">
+            <summary>
+            获取并创建路径
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.GetFilePath(System.String)">
+            <summary>
+            获取并创建文件路径
+            </summary>
+            <param name="directory"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Log.Logger.WriteLog(System.String)">
+            <summary>
+            写入日志
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="T:TK_Library.TK_Log.LogManger">
+            <summary>
+            日志管理类
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Log.LogManger.locker">
+            <summary>
+            锁对象
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Log.LogManger.instance">
+            <summary>
+            函数静态入口
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Log.LogManger.Instance">
+            <summary>
+            函数入口
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Log.LogManger.AddLogger(System.String,System.String)">
+            <summary>
+            添加日志对象
+            </summary>
+            <param name="loggerName"></param>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Log.LogManger.ClearLogBefore(System.String,System.String,System.Int32)">
+            <summary>
+            清理旧日志
+            </summary>
+            <param name="path"></param>
+            <param name="dayCount"></param>
+            <param name="loggerName"></param>
+        </member>
+        <member name="T:TK_Library.TK_Serial.SerialFile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialXML``1(``0,System.Text.Encoding,System.String@)">
+            <summary>
+            序列化XML字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialXML``1(``0,System.String,System.Text.Encoding)">
+            <summary>
+            序列化XML文件
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialXML``1(System.String,System.Text.Encoding,``0@)">
+            <summary>
+            反序列化XML字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="m"></param>
+            <param name="obj"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialXML``1(System.Text.Encoding,System.String,``0@)">
+            <summary>
+            反序列化XML文件
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="filePath"></param>
+            <param name="m"></param>
+            <param name="obj"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialBinary``1(``0,System.Text.Encoding,System.String@)">
+            <summary>
+            序列化二进制字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="encoding"></param>
+            <param name="res"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialBinary``1(``0,System.String,System.Text.Encoding)">
+            <summary>
+            序列化二进制文件
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="filePath"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialBinary``1(System.String,System.Text.Encoding,``0@)">
+            <summary>
+            反序列化二进制字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialBinary``1(System.Text.Encoding,System.String,``0@)">
+            <summary>
+            反序列化二进制文件
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="filePath"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialJson``1(``0,System.Text.Encoding,System.String@)">
+            <summary>
+            序列化JSON字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="encoding"></param>
+            <param name="res"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.SerialJson``1(``0,System.String,System.Text.Encoding)">
+            <summary>
+            序列化JSON文件
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="filePath"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialJson``1(System.String,System.Text.Encoding,``0@)">
+            <summary>
+            反序列化JSON字符串
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Serial.SerialFile.DeSerialJson``1(System.Text.Encoding,System.String,``0@)">
+            <summary>
+            反序列化JSON文件
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj"></param>
+            <param name="filePath"></param>
+            <param name="res"></param>
+            <param name="encoding"></param>
+            <returns></returns>
+        </member>
+        <member name="T:TK_Library.TK_Task.Cyclic">
+            <summary>
+            循环参数
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Task.Cyclic.IsContinue">
+            <summary>
+            是否继续循环
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Task.Cyclic.DelayTime">
+            <summary>
+            等待时间
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Task.Cyclic.#ctor(System.Boolean,System.Int32)">
+            <summary>
+            初始化
+            </summary>
+            <param name="isContinue"></param>
+            <param name="delayTime"></param>
+        </member>
+        <member name="T:TK_Library.TK_Task.CyclicTask">
+            <summary>
+            循环线程
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Task.CyclicTask.task">
+            <summary>
+            执行线程
+            </summary>
+        </member>
+        <member name="F:TK_Library.TK_Task.CyclicTask.locker">
+            <summary>
+            锁
+            </summary>
+        </member>
+        <member name="P:TK_Library.TK_Task.CyclicTask.Running">
+            <summary>
+            运行状态
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTask.Start(System.Action{TK_Library.TK_Task.Cyclic},System.Int32)">
+            <summary>
+            开启循环任务
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTask.Stop(System.Action,System.Int32)">
+            <summary>
+            停止循环任务
+            </summary>
+        </member>
+        <member name="T:TK_Library.TK_Task.CyclicTaskManager">
+            <summary>
+            循环线程管理对象
+            </summary>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTaskManager.CreateCyclicTask">
+            <summary>
+            创建循环线程
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTaskManager.AddCyclicTask(TK_Library.TK_Task.CyclicTask)">
+            <summary>
+            添加循环线程管理
+            </summary>
+            <param name="task"></param>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTaskManager.RemoveCyclicTask(TK_Library.TK_Task.CyclicTask)">
+            <summary>
+            移除循环线程管理
+            </summary>
+            <param name="task"></param>
+        </member>
+        <member name="M:TK_Library.TK_Task.CyclicTaskManager.ClearCyclicTask">
+            <summary>
+            销毁所有循环线程
+            </summary>
+        </member>
+    </members>
+</doc>

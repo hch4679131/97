@@ -1,0 +1,338 @@
+﻿<UserControl
+    x:Class="TY2309_97.View.Recipe"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:TK="clr-namespace:TK_WPF;assembly=TK_WPF"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:TY2309_97.View"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:TY2309_97.ViewModel"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d">
+    <UserControl.DataContext>
+        <vm:RecipeViewModel />
+    </UserControl.DataContext>
+    <TK:TK_ScrollViewer>
+        <StackPanel>
+            <TK:TK_ZoomBox
+                CanExpander="True"
+                Header="基础配方"
+                Icon="Card_Info"
+                IsOpen="False">
+                <StackPanel Orientation="Vertical">
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="配方编号："
+                        Text="{Binding Recipe.RecipeName}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="产品名称："
+                        Text="{Binding Recipe.ProductName}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="产品型号："
+                        Text="{Binding Recipe.ProductModel}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="复测次数："
+                        Text="{Binding Recipe.TestCount}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="起始点上限："
+                        LastContent="g"
+                        Text="{Binding Recipe.BeginNUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="起始点下限："
+                        LastContent="g"
+                        Text="{Binding Recipe.BeginNDown}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="起始点拐点力："
+                        LastContent="g"
+                        Text="{Binding Recipe.BeginN}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="G点上限："
+                        LastContent="g"
+                        Text="{Binding Recipe.GNUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="G点下限："
+                        LastContent="g"
+                        Text="{Binding Recipe.GNDown}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="G点拐点力："
+                        LastContent="g"
+                        Text="{Binding Recipe.GN}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="F点上限："
+                        LastContent="g"
+                        Text="{Binding Recipe.FNUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="F点下限："
+                        LastContent="g"
+                        Text="{Binding Recipe.FNDown}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="F点拐点力："
+                        LastContent="g"
+                        Text="{Binding Recipe.FN}" />
+                </StackPanel>
+            </TK:TK_ZoomBox>
+            <TK:TK_ZoomBox
+                CanExpander="True"
+                Header="测试配方"
+                Icon="System_Recipe_Fill"
+                IsOpen="False">
+                <StackPanel Orientation="Vertical">
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="触点间隙上限(G-起始点)："
+                        LastContent="mm"
+                        Text="{Binding Recipe.GPosUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="触点间隙下限(G-起始点)："
+                        LastContent="mm"
+                        Text="{Binding Recipe.GPosDown}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="超行程上限(F-G)："
+                        LastContent="mm"
+                        Text="{Binding Recipe.FPosUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="超行程下限(F-G)："
+                        LastContent="mm"
+                        Text="{Binding Recipe.FPosDown}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="总行程上限："
+                        LastContent="mm"
+                        Text="{Binding Recipe.TotalPosUp}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="总行程下限："
+                        LastContent="mm"
+                        Text="{Binding Recipe.TotalPosDown}" />
+                </StackPanel>
+            </TK:TK_ZoomBox>
+            <TK:TK_ZoomBox
+                CanExpander="True"
+                Header="工位1轴配方"
+                Icon="System_Change_Fill"
+                IsOpen="False">
+                <TK:TK_ZoomBox.TopContent>
+                    <StackPanel Orientation="Horizontal">
+                        <TK:TK_TextBox
+                            Width="250"
+                            Height="40"
+                            Margin="5"
+                            IsReadOnly="True"
+                            Text="{Binding Dpos1}"
+                            TextBlock.TextAlignment="Center">
+                            <TK:TK_TextBox.FirstContent>
+                                <TK:TK_Button
+                                    Background="#2A58AD"
+                                    ButtonShowType="Icon"
+                                    FontSize="25"
+                                    Foreground="White"
+                                    Icon="System_Up_Fill"
+                                    LongPressTime="50"
+                                    PressCommand="{Binding Run1}"
+                                    PressCommandParameper="True"
+                                    UnPressCommand="{Binding Stop}"
+                                    UnPressCommandParameper="0" />
+                            </TK:TK_TextBox.FirstContent>
+                            <TK:TK_TextBox.LastContent>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock
+                                        Margin="3"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Center"
+                                        Text="mm" />
+                                    <TK:TK_Button
+                                        Background="#2A58AD"
+                                        ButtonShowType="Icon"
+                                        FontSize="25"
+                                        Foreground="White"
+                                        Icon="System_Down_Fill"
+                                        LongPressTime="50"
+                                        PressCommand="{Binding Run1}"
+                                        PressCommandParameper="False"
+                                        UnPressCommand="{Binding Stop}"
+                                        UnPressCommandParameper="0" />
+                                </StackPanel>
+                            </TK:TK_TextBox.LastContent>
+                        </TK:TK_TextBox>
+                        <TK:TK_NumberTextBox
+                            Width="270"
+                            Height="40"
+                            Margin="5"
+                            FirstContent="点动速度"
+                            Interval="0.2"
+                            LastContent="mm/s"
+                            MaxValue="3000"
+                            MinValue="0"
+                            TextBlock.TextAlignment="Center"
+                            Value="{Binding JogSpeed1}" />
+                    </StackPanel>
+                </TK:TK_ZoomBox.TopContent>
+                <StackPanel Orientation="Vertical">
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴快速接触点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[0].QuickPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴测试起始点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[0].BeginPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴测试结束点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[0].EndPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="快速下压速度："
+                        LastContent="mm/s"
+                        Text="{Binding Recipe.DeviceRecipes[0].QuickSpeed}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="测试速度："
+                        LastContent="mm/s"
+                        Text="{Binding Recipe.DeviceRecipes[0].TestSpeed}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="测试前延时："
+                        LastContent="ms"
+                        Text="{Binding Recipe.DeviceRecipes[0].BeginDelay}" />
+                </StackPanel>
+            </TK:TK_ZoomBox>
+            <TK:TK_ZoomBox
+                CanExpander="True"
+                Header="工位2轴配方"
+                Icon="System_Change_Fill"
+                IsOpen="False">
+                <TK:TK_ZoomBox.TopContent>
+                    <StackPanel Orientation="Horizontal">
+                        <TK:TK_TextBox
+                            Width="250"
+                            Height="40"
+                            Margin="5"
+                            IsReadOnly="True"
+                            Text="{Binding Dpos2}"
+                            TextBlock.TextAlignment="Center">
+                            <TK:TK_TextBox.FirstContent>
+                                <TK:TK_Button
+                                    Background="#2A58AD"
+                                    ButtonShowType="Icon"
+                                    FontSize="25"
+                                    Foreground="White"
+                                    Icon="System_Up_Fill"
+                                    LongPressTime="50"
+                                    PressCommand="{Binding Run2}"
+                                    PressCommandParameper="True"
+                                    UnPressCommand="{Binding Stop}"
+                                    UnPressCommandParameper="1" />
+                            </TK:TK_TextBox.FirstContent>
+                            <TK:TK_TextBox.LastContent>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock
+                                        Margin="3"
+                                        HorizontalAlignment="Center"
+                                        VerticalAlignment="Center"
+                                        Text="mm" />
+                                    <TK:TK_Button
+                                        Background="#2A58AD"
+                                        ButtonShowType="Icon"
+                                        FontSize="25"
+                                        Foreground="White"
+                                        Icon="System_Down_Fill"
+                                        LongPressTime="50"
+                                        PressCommand="{Binding Run2}"
+                                        PressCommandParameper="False"
+                                        UnPressCommand="{Binding Stop}"
+                                        UnPressCommandParameper="1" />
+                                </StackPanel>
+                            </TK:TK_TextBox.LastContent>
+                        </TK:TK_TextBox>
+                        <TK:TK_NumberTextBox
+                            Width="270"
+                            Height="40"
+                            Margin="5"
+                            FirstContent="点动速度"
+                            Interval="0.2"
+                            LastContent="mm/s"
+                            MaxValue="3000"
+                            MinValue="0"
+                            TextBlock.TextAlignment="Center"
+                            Value="{Binding JogSpeed2}" />
+                    </StackPanel>
+                </TK:TK_ZoomBox.TopContent>
+                <StackPanel Orientation="Vertical">
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴快速接触点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[1].QuickPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴测试起始点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[1].BeginPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="轴测试结束点："
+                        LastContent="mm"
+                        Text="{Binding Recipe.DeviceRecipes[1].EndPos}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="快速下压速度："
+                        LastContent="mm/s"
+                        Text="{Binding Recipe.DeviceRecipes[1].QuickSpeed}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="测试速度："
+                        LastContent="mm/s"
+                        Text="{Binding Recipe.DeviceRecipes[1].TestSpeed}" />
+                    <TK:TK_TextBox
+                        Margin="50,5,50,5"
+                        FirstContent="测试前延时："
+                        LastContent="ms"
+                        Text="{Binding Recipe.DeviceRecipes[1].BeginDelay}" />
+                </StackPanel>
+            </TK:TK_ZoomBox>
+            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal">
+                <TK:TK_Button
+                    Width="150"
+                    Height="40"
+                    Margin="5"
+                    Background="#2A58AD"
+                    Command="{Binding OK}"
+                    Content="保存"
+                    FontSize="20"
+                    Foreground="White"
+                    Icon="System_SaveFile_Fill" />
+                <TK:TK_Button
+                    Width="150"
+                    Height="40"
+                    Margin="5"
+                    Background="#2A58AD"
+                    Command="{Binding No}"
+                    Content="取消"
+                    FontSize="20"
+                    Foreground="White"
+                    Icon="Card_Error" />
+            </StackPanel>
+
+        </StackPanel>
+    </TK:TK_ScrollViewer>
+</UserControl>

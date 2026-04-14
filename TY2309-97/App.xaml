@@ -1,0 +1,103 @@
+﻿<Application
+    x:Class="TY2309_97.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:hp="clr-namespace:TY2309_97.Helper"
+    xmlns:local="clr-namespace:TY2309_97"
+    ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <FontFamily x:Key="Time">pack://application:,,,/TY2309-97;component/Iconfont/#DS-Digital</FontFamily>
+
+        <Style x:Key="Light" TargetType="CheckBox">
+            <Setter Property="SnapsToDevicePixels" Value="True" />
+            <Setter Property="IsEnabled" Value="False" />
+            <Setter Property="Height" Value="50" />
+            <Setter Property="Width" Value="Auto" />
+            <Setter Property="Background" Value="AliceBlue" />
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="CheckBox">
+                        <StackPanel Orientation="Horizontal">
+                            <Border
+                                x:Name="PART_Border"
+                                Width="40"
+                                Height="40"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Background="AliceBlue"
+                                CornerRadius="20" />
+                            <ContentControl
+                                HorizontalAlignment="Left"
+                                VerticalAlignment="Center"
+                                Content="{TemplateBinding Content}"
+                                Foreground="Black" />
+                        </StackPanel>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="PART_Border" Property="Background" Value="#005CA1" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="DeviceStateBorder" TargetType="ContentControl">
+            <Setter Property="SnapsToDevicePixels" Value="True" />
+            <Setter Property="hp:DeviceStateHelper.DeviceState" Value="Wait" />
+            <Setter Property="Margin" Value="1" />
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+            <Setter Property="VerticalAlignment" Value="Stretch" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ContentControl">
+                        <Border
+                            Name="PART_Back"
+                            Width="{TemplateBinding Width}"
+                            Height="{TemplateBinding Height}"
+                            Background="White"
+                            BorderThickness="0">
+                            <TextBlock
+                                Name="PART_Text"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                FontSize="{TemplateBinding FontSize}"
+                                FontStyle="Italic"
+                                FontWeight="Heavy"
+                                Foreground="White" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="Burn">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#FFFD01" />
+                                <Setter TargetName="PART_Text" Property="Foreground" Value="Black" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="BURN" />
+                            </Trigger>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="NG">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#DA0001" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="NG" />
+                            </Trigger>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="OK">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#019241" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="OK" />
+                            </Trigger>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="Test">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#FFFD01" />
+                                <Setter TargetName="PART_Text" Property="Foreground" Value="Black" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="TEST" />
+                            </Trigger>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="Wait">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#005CA1" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="WAIT" />
+                            </Trigger>
+                            <Trigger Property="hp:DeviceStateHelper.DeviceState" Value="Error">
+                                <Setter TargetName="PART_Back" Property="Background" Value="#DA0001" />
+                                <Setter TargetName="PART_Text" Property="Text" Value="ERROR" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Application.Resources>
+</Application>
